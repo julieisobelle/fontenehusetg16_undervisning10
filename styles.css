@@ -1,13 +1,23 @@
+/*
+Color palette:
+--brick-ember: #bb010bff;
+--flag-red: #cd1624ff;
+--dark-emerald: #006f57ff;
+--jungle-teal: #23856dff;
+--bright-snow: #faf8f8ff;
+*/
+
 /* -- GLOBAL -- */
 body {
   height: 100svh;
   margin: 0;
   display: flex;
   flex-direction: column;
+  font-family: "Roboto";
 }
 
 img {
-  width: 100%;
+  max-width: 100%;
 }
 
 /* -- HEADER -- */
@@ -17,7 +27,7 @@ img {
   justify-content: space-between;
   align-items: center;
   padding: 0 8px;
-  border-bottom: 1px solid black;
+  border-bottom: 1px solid #bb010bff;
 }
 
 .logo {
